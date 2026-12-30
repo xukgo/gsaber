@@ -1,6 +1,6 @@
 module github.com/xukgo/gsaber
 
-go 1.20
+go 1.22
 
 require (
 	github.com/buger/jsonparser v1.1.1
@@ -17,7 +17,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.6 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/ericlagergren/decimal v0.0.0-20211103172832-aca2edc11f73 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
